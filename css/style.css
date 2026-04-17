@@ -1,0 +1,196 @@
+/* Skip to Main Content link */
+.skip {
+    position: absolute;
+    left: -10000px;
+    top: auto;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+.skip:focus {
+    position: static;
+    width: auto;
+    height: auto;
+}
+
+
+/* Navigation */
+nav {
+    display: flex;
+    padding: 20px 80px 20px 40px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav li {
+    width: 120px;
+}
+
+
+/* Images */
+img {
+    width: 100%;
+    border: 2px solid #c8d7db;
+    padding: 12px;
+    border-radius: 12px;
+}
+
+
+/* Grid property */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    padding-top: 0;
+}
+
+
+/* Flex property */
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0;
+    margin: 0;
+    gap: 56px;
+    text-align: center;
+    list-style: none;
+}
+
+
+/* Hover pseudo-class */
+nav a:hover {
+    font-weight: bold;
+}
+
+nav a {
+    transition-property: font-weight;
+    transition-duration: .2s, 1s;
+    transition-timing-function: ease-in;
+    transition-delay: 0s, 1s;
+}
+
+
+/* n-th child selector */
+section li:nth-child(odd) {
+    background-color: #f0f4f5;
+}
+
+
+/* Other */
+.current {
+    color: #3d3af2;
+}
+
+body {
+    color: #0B1215;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    background-color: #f0f4f5;
+}
+
+h1 {
+    font-size: 24px;
+    color: #3d3af2;
+}
+
+section {
+    padding: 24px;
+    max-width: 1000px;
+    margin: 24px auto;
+    border-radius: 24px;
+}
+
+.solid {
+    background-color: #ffffff;
+    padding: 24px;
+    max-width: 1000px;
+    margin: 24px auto;
+    border-radius: 24px;
+    border-bottom: 4px solid #c8d7db;
+}
+
+h2 {
+    font-size: 200%;
+}
+
+h3 {
+    font-size: 18px;
+    margin: 12px 0px 8px 0;
+}
+
+header {
+    background-color: #ffffff;
+    margin: 0;
+    border-bottom: 4px solid #c8d7db;
+}
+
+.hero-section {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.hero-section img {
+    height: 500px;
+    object-fit: cover;
+    object-position: top;
+    margin-top: 32px;
+}
+
+footer {
+    text-align: center;
+    padding: 18px;
+}
+
+a{
+    color: inherit;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.grid-item {
+    background-color: #ffffff;
+    padding: 24px;
+    border-radius: 24px;
+    border-bottom: 4px solid #c8d7db;
+    transition-property: transform;
+    transition-duration: .2s, 1s;
+    transition-timing-function: ease-in;
+    transition-delay: 0s, 1s;
+}
+
+.grid-item:hover{
+  transform: translateY(-4px);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+@media (max-width: 700px){
+  .grid{
+    grid-template-columns: 1fr;
+  }
+}
+
+section ul {
+    list-style: none;
+    margin: 32px 0;
+    padding: 0;
+}
+
+section li {
+    display: flex;
+    padding: 12px 24px;
+    margin-bottom: 8px;
+    border-radius: 12px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.link {
+    color: #3d3af2;
+    text-decoration: underline;
+}
